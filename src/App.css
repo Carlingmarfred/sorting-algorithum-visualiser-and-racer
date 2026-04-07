@@ -1,0 +1,172 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  padding: 1rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #1e293b;
+}
+
+.controls {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.control-group label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  color: #94a3b8;
+  font-weight: 600;
+}
+
+select, button {
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  color: white;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+button:hover {
+  background-color: #334155;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button.primary {
+  background-color: #3b82f6;
+  border-color: #2563eb;
+}
+
+button.primary:hover {
+  background-color: #2563eb;
+}
+
+button.toggle {
+  background-color: #1e293b;
+  border-color: #3b82f6;
+  color: #3b82f6;
+}
+
+button.toggle.active {
+  background-color: #3b82f6;
+  color: white;
+}
+
+input[type="range"] {
+  width: 100px;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  gap: 1rem;
+  overflow: hidden;
+}
+
+.visualizer-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #1e293b55;
+  border-radius: 1rem;
+  padding: 1rem;
+  border: 1px solid #1e293b;
+}
+
+.visualizer-title {
+  margin: 0 0 1rem 0;
+  font-size: 1rem;
+  color: #3b82f6;
+  text-align: center;
+}
+
+.visualizer-container {
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 1px;
+  background-color: #0f172a;
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+  overflow: hidden;
+}
+
+.bar {
+  flex: 1;
+  background-color: #3b82f6;
+  border-radius: 1px 1px 0 0;
+}
+
+.bar.comparing {
+  background-color: #ef4444;
+}
+
+.bar.swapping {
+  background-color: #f59e0b;
+}
+
+.bar.active {
+  background-color: #10b981;
+}
+
+.bar.sorted {
+  background-color: #8b5cf6;
+}
+
+.visualizer-info {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.info-label {
+  font-size: 0.65rem;
+  color: #94a3b8;
+  text-transform: uppercase;
+}
+
+.info-value {
+  font-weight: bold;
+  font-family: monospace;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 800px) {
+  .main-content {
+    flex-direction: column;
+    overflow-y: auto;
+  }
+  .visualizer-wrapper {
+    min-height: 300px;
+  }
+}
